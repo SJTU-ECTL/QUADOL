@@ -1,15 +1,14 @@
 # QUADOL: A Quality-Driven Approximate Logic Synthesis Method Exploiting Dual-Output LUTs for Modern FPGAs
 
 > [!IMPORTANT]
-> **Erratum: Correction to Table V**
+> **Erratum and Revised Manuscript**
 >
-> An error has been identified in the Average Runtime
-> results reported in Table V of our QUADOL paper.
-> Please refer to [ERRATUM.md](./ERRATUM.md) for the
-> explanation and corrected experimental results.
+> Errors in Table V, Fig. 5, and Fig. 7 have been identified
+> and corrected. The main conclusions of the paper remain
+> unchanged following a review of the corrected results.
 >
-> We welcome independent verification and reproduction
-> of our experimental results.
+> - [Erratum and Correction Details](./ERRATUM.md)
+> - [Revised Manuscript (PDF)](https://gc.sjtu.edu.cn/~wkqian/papers/QUADOL_A_Quality-Driven_Approximate_Logic_Synthesis_Method_Leveraging_Dual-Output_LUTs_for_Modern_FPGAs_DATE.pdf)
 
 ## Requirements
 ### ALSRAC Dependency
